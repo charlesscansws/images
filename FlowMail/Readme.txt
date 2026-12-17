@@ -6,4 +6,4 @@ https://charlesscansws.github.io/images/FlowMail/JobSeekerIntro.gif
 https://charlesscansws.github.io/images/FlowMail/FlowMailStudioLogo300x50.png
 https://charlesscansws.github.io/images/Flowmail_Circle.png
 
-https://charlesscansws.github.io/images/FlowMail/Circle_Logo_351.png
+https://charlesscansws.github.io/images/FlowMail/Flowmail_Circle.png
